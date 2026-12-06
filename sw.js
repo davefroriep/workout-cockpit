@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ss2k-cockpit-v44';
+const CACHE_NAME = 'ss2k-cockpit-v45';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
